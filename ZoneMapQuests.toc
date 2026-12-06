@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: ZoneMapQuests
+## Notes: Questie's quest markers on the Shift+M zone map too, as the world map shows them (hidden ones left out, turn-ins in front); hover one for Questie's tooltip. /zmq: on/off, size.
+## Version: 1.3
+## OptionalDeps: Questie, Leatrix_Maps
+## SavedVariables: ZoneMapQuestsDB
+
+ZoneMapQuests.lua
